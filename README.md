@@ -46,12 +46,11 @@ This project demonstrates how to consolidate **4 multi-domain datasets** into a 
 3. **📈 SaaS Growth:** MRR/ARR trends, Trial-to-Paid conversion, Logo/Revenue Churn %, and Net Revenue Retention (NRR).
 <img width="1334" height="750" alt="Screenshot 2026-12-23 111212" src="https://github.com/user-attachments/assets/8eba5b6b-5640-42d1-9a99-f408f55bf53d" />
 
-4. **🔄 Retention & Funnel:** Checkout conversion funnel, Cart Abandonment analysis, Customer LTV, and Monthly Cohort Retention.
-<img width="1145" height="638" alt="Screenshot 2026-12-23 101109" src="https://github.com/user-attachments/assets/ab2c9950-7dda-4354-ae17-7eeee6605876" />
-
-5. **📢 Paid Ads & Marketing:** Cross-channel performance (Meta, Google, TikTok), ROAS vs. Spend, CTR, and CPC.
+4. **📢 Paid Ads & Marketing:** Cross-channel performance (Meta, Google, TikTok), ROAS vs. Spend, CTR, and CPC.
 <img width="1334" height="753" alt="Screenshot 2026-12-23 082944" src="https://github.com/user-attachments/assets/6ea8e12e-3626-42e0-ac9a-13977cd629e1" />
 
+5. **🔄 Retention & Funnel:** Checkout conversion funnel, Cart Abandonment analysis, Customer LTV, and Monthly Cohort Retention.
+<img width="1145" height="638" alt="Screenshot 2026-12-23 101109" src="https://github.com/user-attachments/assets/ab2c9950-7dda-4354-ae17-7eeee6605876" />
 ---
 
 ## 🧭 Key Finding Report()
