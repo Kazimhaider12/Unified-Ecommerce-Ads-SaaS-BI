@@ -46,27 +46,31 @@ This project demonstrates how to consolidate **4 multi-domain datasets** into a 
 3. **📈 SaaS Growth:** MRR/ARR trends, Trial-to-Paid conversion, Logo/Revenue Churn %, and Net Revenue Retention (NRR).
 <img width="1334" height="750" alt="Screenshot 2026-12-23 111212" src="https://github.com/user-attachments/assets/8eba5b6b-5640-42d1-9a99-f408f55bf53d" />
 
-**🔄 Retention & Funnel:** Checkout conversion funnel, Cart Abandonment analysis, Customer LTV, and Monthly Cohort Retention.
+4. **🔄 Retention & Funnel:** Checkout conversion funnel, Cart Abandonment analysis, Customer LTV, and Monthly Cohort Retention.
 <img width="1145" height="638" alt="Screenshot 2026-12-23 101109" src="https://github.com/user-attachments/assets/ab2c9950-7dda-4354-ae17-7eeee6605876" />
 
-**📢 Paid Ads & Marketing:** Cross-channel performance (Meta, Google, TikTok), ROAS vs. Spend, CTR, and CPC.
+5. **📢 Paid Ads & Marketing:** Cross-channel performance (Meta, Google, TikTok), ROAS vs. Spend, CTR, and CPC.
 <img width="1334" height="753" alt="Screenshot 2026-12-23 082944" src="https://github.com/user-attachments/assets/6ea8e12e-3626-42e0-ac9a-13977cd629e1" />
 
 ---
 
 ## 🧭 Key Finding Report()
 Ecommerce: 
+
 <img width="521" height="439" alt="image" src="https://github.com/user-attachments/assets/5fc176d4-994e-4f52-b060-202deda408d7" />
 <img width="509" height="431" alt="image" src="https://github.com/user-attachments/assets/0e2e7537-81c5-4b74-9cad-c74bde244605" />
 
 SaaS: 
+
 <img width="459" height="381" alt="image" src="https://github.com/user-attachments/assets/ebbaf717-808f-4cb8-a28d-96d3190a3c3e" />
 <img width="495" height="413" alt="image" src="https://github.com/user-attachments/assets/efed9387-0cb4-41f2-b9de-7d468486b935" />
 
 Retention & funnel:
+
 <img width="524" height="425" alt="image" src="https://github.com/user-attachments/assets/1ec3a4e1-6ebe-498f-a88f-1c09f17da2e4" />
 
 Paid Ads:
+
 <img width="516" height="338" alt="image" src="https://github.com/user-attachments/assets/79565052-df9c-41d2-8adf-fbd4dbb63de4" />
 <img width="519" height="424" alt="image" src="https://github.com/user-attachments/assets/6f1057bc-cc72-491c-bed7-24386b2cc973" />
 
